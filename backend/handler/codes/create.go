@@ -6,9 +6,9 @@ import (
 
 	"github.com/labstack/echo/v4"
 
-	"github.com/randspace0/ketikode/backend/handler"
-	executor "github.com/randspace0/ketikode/backend/helpers/ketikode-executor"
-	"github.com/randspace0/ketikode/backend/repository/codes"
+	"github.com/randspace/ketikode/backend/handler"
+	executor "github.com/randspace/ketikode/backend/helpers/ketikode-executor"
+	"github.com/randspace/ketikode/backend/repository/codes"
 )
 
 // The home page posts these as form fields; echo only matches them by tag.

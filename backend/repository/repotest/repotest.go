@@ -7,8 +7,8 @@ import (
 	"github.com/glebarez/sqlite"
 	"gorm.io/gorm"
 
-	"github.com/randspace0/ketikode/backend/repository"
-	"github.com/randspace0/ketikode/backend/repository/migrate"
+	"github.com/randspace/ketikode/backend/repository"
+	"github.com/randspace/ketikode/backend/repository/migrate"
 )
 
 func Open(t *testing.T) {

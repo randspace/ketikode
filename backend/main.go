@@ -14,9 +14,9 @@ import (
 
 	"github.com/gorilla/sessions"
 
-	"github.com/randspace0/ketikode/backend/handler"
-	"github.com/randspace0/ketikode/backend/repository"
-	"github.com/randspace0/ketikode/backend/repository/migrate"
+	"github.com/randspace/ketikode/backend/handler"
+	"github.com/randspace/ketikode/backend/repository"
+	"github.com/randspace/ketikode/backend/repository/migrate"
 )
 
 func main() {

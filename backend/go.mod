@@ -1,4 +1,4 @@
-module github.com/randspace0/ketikode/backend
+module github.com/randspace/ketikode/backend
 
 go 1.26.0
 

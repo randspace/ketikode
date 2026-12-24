@@ -9,9 +9,9 @@ import (
 
 	"github.com/labstack/echo/v4"
 
-	"github.com/randspace0/ketikode/backend/handler/codes"
-	"github.com/randspace0/ketikode/backend/handler/handlertest"
-	repocodes "github.com/randspace0/ketikode/backend/repository/codes"
+	"github.com/randspace/ketikode/backend/handler/codes"
+	"github.com/randspace/ketikode/backend/handler/handlertest"
+	repocodes "github.com/randspace/ketikode/backend/repository/codes"
 )
 
 // Posts the same form the home page submits, against a stub executor.

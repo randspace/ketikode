@@ -3,11 +3,11 @@ package users_test
 import (
 	"testing"
 
-	"github.com/randspace0/ketikode/backend/repository"
-	"github.com/randspace0/ketikode/backend/repository/migrate"
-	"github.com/randspace0/ketikode/backend/repository/programminglang"
-	"github.com/randspace0/ketikode/backend/repository/repotest"
-	"github.com/randspace0/ketikode/backend/repository/users"
+	"github.com/randspace/ketikode/backend/repository"
+	"github.com/randspace/ketikode/backend/repository/migrate"
+	"github.com/randspace/ketikode/backend/repository/programminglang"
+	"github.com/randspace/ketikode/backend/repository/repotest"
+	"github.com/randspace/ketikode/backend/repository/users"
 )
 
 func TestCreateEnforcesUniqueUsernameAndEmail(t *testing.T) {

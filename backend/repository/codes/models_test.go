@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/randspace0/ketikode/backend/repository/codes"
-	"github.com/randspace0/ketikode/backend/repository/repotest"
+	"github.com/randspace/ketikode/backend/repository/codes"
+	"github.com/randspace/ketikode/backend/repository/repotest"
 )
 
 func create(t *testing.T, language string, owner uint64) *codes.Codes {
