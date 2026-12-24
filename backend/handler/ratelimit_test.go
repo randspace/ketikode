@@ -7,7 +7,7 @@ import (
 
 	"github.com/labstack/echo/v4"
 
-	"github.com/randspace0/ketikode/backend/handler"
+	"github.com/randspace/ketikode/backend/handler"
 )
 
 func TestRateLimitIsPerIP(t *testing.T) {

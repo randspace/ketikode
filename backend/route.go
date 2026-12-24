@@ -5,11 +5,11 @@ import (
 
 	"github.com/labstack/echo/v4"
 
-	"github.com/randspace0/ketikode/backend/handler"
-	"github.com/randspace0/ketikode/backend/handler/admin"
-	"github.com/randspace0/ketikode/backend/handler/adminutil"
-	"github.com/randspace0/ketikode/backend/handler/codes"
-	"github.com/randspace0/ketikode/backend/handler/users"
+	"github.com/randspace/ketikode/backend/handler"
+	"github.com/randspace/ketikode/backend/handler/admin"
+	"github.com/randspace/ketikode/backend/handler/adminutil"
+	"github.com/randspace/ketikode/backend/handler/codes"
+	"github.com/randspace/ketikode/backend/handler/users"
 )
 
 func route(e *echo.Echo) {

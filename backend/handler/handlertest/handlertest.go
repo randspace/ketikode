@@ -13,8 +13,8 @@ import (
 	"github.com/labstack/echo-contrib/session"
 	"github.com/labstack/echo/v4"
 
-	"github.com/randspace0/ketikode/backend/handler"
-	"github.com/randspace0/ketikode/backend/repository/repotest"
+	"github.com/randspace/ketikode/backend/handler"
+	"github.com/randspace/ketikode/backend/repository/repotest"
 )
 
 func New(t *testing.T) *echo.Echo {

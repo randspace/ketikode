@@ -7,7 +7,7 @@ import (
 	"golang.org/x/crypto/bcrypt"
 	"gorm.io/gorm"
 
-	"github.com/randspace0/ketikode/backend/repository"
+	"github.com/randspace/ketikode/backend/repository"
 )
 
 type Users struct {

@@ -7,11 +7,11 @@ import (
 
 	"github.com/labstack/echo/v4"
 
-	"github.com/randspace0/ketikode/backend/handler"
-	"github.com/randspace0/ketikode/backend/handler/handlertest"
-	"github.com/randspace0/ketikode/backend/handler/users"
-	"github.com/randspace0/ketikode/backend/repository"
-	repo "github.com/randspace0/ketikode/backend/repository/users"
+	"github.com/randspace/ketikode/backend/handler"
+	"github.com/randspace/ketikode/backend/handler/handlertest"
+	"github.com/randspace/ketikode/backend/handler/users"
+	"github.com/randspace/ketikode/backend/repository"
+	repo "github.com/randspace/ketikode/backend/repository/users"
 )
 
 func app(t *testing.T) *echo.Echo {

@@ -1,3 +1,3 @@
-module github.com/randspace0/ketikode/executor
+module github.com/randspace/ketikode/executor
 
 go 1.22

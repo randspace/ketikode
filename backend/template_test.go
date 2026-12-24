@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/randspace0/ketikode/backend/repository/codes"
-	"github.com/randspace0/ketikode/backend/repository/programminglang"
-	"github.com/randspace0/ketikode/backend/repository/users"
+	"github.com/randspace/ketikode/backend/repository/codes"
+	"github.com/randspace/ketikode/backend/repository/programminglang"
+	"github.com/randspace/ketikode/backend/repository/users"
 )
 
 func TestEveryPageRenders(t *testing.T) {

@@ -4,9 +4,9 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 
-	"github.com/randspace0/ketikode/backend/repository/codes"
-	"github.com/randspace0/ketikode/backend/repository/programminglang"
-	"github.com/randspace0/ketikode/backend/repository/users"
+	"github.com/randspace/ketikode/backend/repository/codes"
+	"github.com/randspace/ketikode/backend/repository/programminglang"
+	"github.com/randspace/ketikode/backend/repository/users"
 )
 
 // Languages must match the executor's languages.go.

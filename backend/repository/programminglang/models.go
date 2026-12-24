@@ -1,7 +1,7 @@
 package programminglang
 
 import (
-	"github.com/randspace0/ketikode/backend/repository"
+	"github.com/randspace/ketikode/backend/repository"
 )
 
 type ProgrammingLang struct {
